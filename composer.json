@@ -1,0 +1,27 @@
+{
+    "name": "magedock/module-core",
+    "description": "MageDock Core: tells the MageDock app which extra admin features this store offers, and where they go.",
+    "type": "magento2-module",
+    "version": "0.1.0",
+    "license": "OSL-3.0",
+    "require": {
+        "php": "~8.2.0||~8.3.0||~8.4.0",
+        "magento/framework": "*",
+        "magento/module-backend": "*",
+        "magento/module-webapi": "*",
+        "magento/module-store": "*"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "MageDock\\Core\\": ""
+        }
+    },
+    "homepage": "https://magedock.app",
+    "support": {
+        "issues": "https://github.com/magedock-app/module-core/issues",
+        "source": "https://github.com/magedock-app/module-core"
+    }
+}

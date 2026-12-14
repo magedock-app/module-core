@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <preference for="MageDock\Core\Api\ManifestInterface" type="MageDock\Core\Model\Manifest"/>
+    <preference for="MageDock\Core\Api\Data\ResultInterface" type="MageDock\Core\Model\Result"/>
+    <!-- Sub-modules add themselves here from their own di.xml:
+         <type name="MageDock\Core\Model\ExtensionPool"><arguments><argument name="extensions" xsi:type="array">
+             <item name="config" xsi:type="object">MageDock\Config\Model\Extension</item>
+         </argument></arguments></type> -->
+    <type name="MageDock\Core\Model\ExtensionPool">
+        <arguments>
+            <argument name="extensions" xsi:type="array"/>
+        </arguments>
+    </type>
+</config>

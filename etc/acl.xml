@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Acl/etc/acl.xsd">
+    <acl>
+        <resources>
+            <resource id="Magento_Backend::admin">
+                <!-- Every MageDock module puts its own resources under this one, so a role editor
+                     shows one "MageDock app" tree. -->
+                <resource id="MageDock_Core::api" title="MageDock App" sortOrder="900"/>
+            </resource>
+        </resources>
+    </acl>
+</config>
