@@ -264,7 +264,7 @@ to sort and filter on), `hidden`. `fromCollection()` runs filters, search, sort 
 
 **Form fields**: `id`, `label`, `type`, `value`, `options` (`[{"value", "label"}]`), `required`,
 `readonly`, `comment`, `validation` (Magento's classes; `validate-number` gives a numeric keyboard).
-Types: `text` and `textarea`; `select` (also for yes/no, with options `1`/`0`); `multiselect` and
+Types: `text` and `textarea`; `boolean` (a switch; send a bool or `1`/`0`, the app saves `1`/`0`; needs MageDock 1.0.1 or later, older versions show a text box, so use a `select` with options `1`/`0` if you must support them); `select`; `multiselect` and
 `checkboxes` (a list of switches); `password` (the value is never sent back, set `has_value`); `label`
 (read-only text). Other types are edited as plain text; fields with `supported: false` show read-only. A save sends
 `{<id param>, "values": {...}}` with only the changed fields, as strings. The form payload may also set
