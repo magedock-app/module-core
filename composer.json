@@ -2,7 +2,7 @@
     "name": "magedock/module-core",
     "description": "MageDock Core: tells the MageDock app which extra admin features this store offers, and where they go.",
     "type": "magento2-module",
-    "version": "0.1.3",
+    "version": "0.1.4",
     "license": "OSL-3.0",
     "require": {
         "php": "~8.2.0||~8.3.0||~8.4.0||~8.5.0",
